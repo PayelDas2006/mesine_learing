@@ -1,0 +1,1 @@
+this is the code supervise_learing part1 and part2 including my mesine learing. and i pratice for this chapter then i move to the next chapter and in this chapter i also slove the canteen dataset problem for real life problem. Thanku.
